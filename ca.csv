@@ -206,7 +206,6 @@ c5a205ec-4c83-410d-9a49-7ad8a83dbd5d,need.ca,resell,,,high,low,4,CENTRALNIC CANA
 0700c702-929c-420c-af22-cdd89a44d5b3,dunkel.ca,available,8.66,9.15,high,low,6,porkbun,,
 6acb5f55-2e87-4a28-ab5f-6f5b77509a75,barkeeper.ca,available,9.19,9.19,high,low,10,cloudflare,,
 6440f229-c8d0-41f8-b90a-1abe5771c09e,gore.ca,available,,,high,low,4,,,
-242b1cb3-6bf1-4f79-8ea9-d15061c97f9c,aftershave.ca,resell,,,high,low,10,,,
 2cddf48e-fc17-4502-883e-5bd5958f48c3,unparalleled.ca,resell,,,high,low,12,,,
 d528bc81-1f6e-424f-b8ff-7d35a3be4978,tantra.ca,resell,,,high,low,6,,,
 124218bf-27dd-4530-ade0-6c74c4134b41,inpour.ca,available,9.32,9.32,high,low,6,spaceship,,
@@ -462,6 +461,7 @@ dfa61ca6-d0c2-453b-bde2-b6a3d47ba3e6,brassboard.ca,available,8.78,9.16,high,low,
 fad94bd1-ed92-42a2-8031-e55330138ab9,knobs.ca,resell,,,medium,low,5,,,
 23af9715-36be-4102-baba-861d7e915c66,dress.ca,resell,,,high,low,5,Grape Inc.,24/01/2002 15:02,24/01/2027 05:00
 ad226081-bc96-44db-ba30-ee570afbcc7e,basilar.ca,available,11.98,14.98,medium,low,7,namecheap,,
+2240595d-5ab9-4868-b58c-001940329e7c,vaportight.ca,available,9.32,9.32,high,low,10,spaceship,,
 6aaa11da-5a3a-4cea-ba28-07169841de69,youngin.ca,available,9.19,9.19,high,low,7,cloudflare,,
 375aa69d-512f-4465-92ef-524decda3ea7,cocoyam.ca,available,9.19,9.19,high,low,7,cloudflare,,
 7df5454a-afd3-450d-be6b-0e5b88004a74,boylike.ca,available,9.99,9.99,high,low,7,namesilo,,
@@ -955,6 +955,7 @@ e42115ec-d4f0-4392-a8f8-ddc9e8929cfb,doctrine.ca,resell,,,high,medium,8,MyID.ca 
 54b68933-2e0f-46ba-9bab-ce4ecfeb2548,acceptive.ca,available,9.32,9.32,high,low,9,spaceship,,
 4767b290-4e53-475c-9bc7-3434ce950017,punks.ca,resell,,,high,low,5,,,
 0a16ea7a-8566-4e6b-8438-82183a6555c2,xxxiii.ca,available,9.99,9.99,high,low,6,namesilo,,
+362c1b22-1633-4342-b425-2a6d5bafbf40,friended.ca,available,9.32,9.32,high,low,8,spaceship,,
 df0f78af-6de6-47d7-aedd-6ea27cdaa89b,cabbie.ca,resell,,,high,low,6,,,
 b71bda3f-1c68-4715-b386-759399c1505c,contingents.ca,available,9.19,9.19,medium,low,11,cloudflare,,
 fb4f565e-399e-449f-baa5-5918c224b624,disclosing.ca,available,9.99,9.99,high,low,10,namesilo,,
@@ -998,4 +999,3 @@ b786c80a-6830-4282-bc59-4ebec064bca8,chronometer.ca,available,9.32,9.32,high,low
 64da2014-d449-428b-b570-3bd65261b602,bottlenose.ca,available,9.99,9.99,high,low,10,namesilo,,
 a7ffb3ea-097f-4b5a-acee-f1feb03ab1e4,herbaceous.ca,available,11.98,14.98,high,low,10,namecheap,,
 c3261695-ab35-43b4-a9a2-e41e7c584c0f,sated.ca,available,9.19,9.19,high,low,5,cloudflare,,
-f1b8da93-18b7-48fc-93fb-15109de63bda,spirits.ca,resell,,,high,low,7,"Go Daddy Domains Canada, Inc",06/02/2008 20:21,06/02/2029 05:00
