@@ -1,4 +1,5 @@
 id,domain,status,purchase_price,renewal_price,attractiveness,demand,length,registrar,created_at,expires_at
+0a13aa8c-d7b9-4834-8796-6f611b269f80,ecobrick.ca,available,9.32,9.32,high,low,8,spaceship,,
 40a1247c-cc35-4da9-942c-242a0808bfac,husbandman.ca,available,9.32,9.32,high,low,10,spaceship,,
 bbc1cbb1-4317-4054-b514-7223f994b92e,ankus.ca,available,9.99,9.99,high,low,5,namesilo,,
 2d1cd9cd-7de1-4495-a3f9-a8e6f31c4c73,splay.ca,available,9.99,9.99,high,low,5,namesilo,,
@@ -63,6 +64,7 @@ b71ec47b-8d73-4cb4-bfe2-a146c44263a8,spectacled.ca,available,9.99,9.99,high,low,
 ed134a19-f63b-40ea-9865-68d2e0c8e9ca,gaseous.ca,available,9.32,9.32,high,low,7,spaceship,,
 4fd2b7c5-3ab5-4382-bf94-b0664e3894fa,songstress.ca,available,8.54,9.23,high,low,10,dynadot,,
 46a3ca86-fd96-444f-9e60-743d62178eff,moviehouse.ca,available,9.32,9.32,high,low,10,spaceship,,
+b19a116f-99b7-4210-994e-52e71b73c607,speedpaint.ca,available,9.99,9.99,high,low,10,namesilo,,
 6fe228d1-0ced-46bd-9715-17552b22b783,larking.ca,available,9.99,9.99,high,low,7,namesilo,,
 27248e0d-e0d5-47f4-95cb-3074bd873e71,dozen.ca,resell,,,high,low,5,Webnames.ca Inc.,30/05/2005 00:50,29/05/2027 04:00
 aba4d02d-0c2f-474d-8ef5-921d278b0c63,beponder.ca,available,9.19,9.19,high,low,8,cloudflare,,
@@ -201,6 +203,7 @@ e0365dc5-9674-4911-9815-b41023933958,exulting.ca,available,9.99,9.99,high,low,8,
 c5a205ec-4c83-410d-9a49-7ad8a83dbd5d,need.ca,resell,,,high,low,4,CENTRALNIC CANADA INC,09/03/2022 19:00,09/03/2027 19:00
 8ba38cec-3102-4f6a-89f7-9081e63b1edf,aske.ca,available,9.19,9.19,high,low,4,cloudflare,,
 5c92bae4-5229-4180-ae09-82789132d07c,rents.ca,resell,,,high,low,5,,,
+c3b627d0-afd3-4278-a26a-78ef8c8483ad,recupe.ca,available,6.52,9.13,high,low,6,porkbun,,
 28e42ec3-9d9d-4c7b-b532-99656a0060a6,golfcart.ca,resell,,,high,low,8,,,
 4c7f64a9-f6bb-4604-a931-b38c8424533d,roamed.ca,available,9.32,9.32,medium,low,6,spaceship,,
 0700c702-929c-420c-af22-cdd89a44d5b3,dunkel.ca,available,8.66,9.15,high,low,6,porkbun,,
@@ -260,6 +263,7 @@ f4e2e1c7-4803-41e4-8895-748bb720a684,congrats.ca,resell,,,high,low,8,CENTRALNIC 
 38475437-f51b-4cbe-a07a-e8193b86688e,calve.ca,available,8.56,9.25,high,low,5,dynadot,,
 ec2e3c9b-1796-49b3-ab2d-a42f3203df4f,pyrogenous.ca,available,9.32,9.32,high,low,10,spaceship,,
 5e7d5fbe-8ff9-4886-ba59-1fc0683a0117,stylised.ca,available,9.99,9.99,high,low,8,namesilo,,
+b35cd3c1-120c-4d83-b519-d9578b531ef6,manganize.ca,available,9.99,9.99,high,low,9,namesilo,,
 43b5e9f0-7f5e-41a0-a7e2-991ef3ca6018,thumping.ca,available,9.99,9.99,high,low,8,namesilo,,
 f0a739d9-c699-4b43-b094-ccb8a95e7242,casualness.ca,available,9.99,9.99,high,low,10,namesilo,,
 41ec0967-8324-4797-ba2b-a783659f6193,exoskeleton.ca,resell,,,high,low,11,,,
@@ -273,6 +277,7 @@ decd1369-718f-4cbd-b5c5-e7ad58136c96,twitterer.ca,available,9.32,9.32,high,low,9
 e027911b-4821-4773-8f5b-8683f5635a61,amortise.ca,available,9.32,9.32,high,low,8,spaceship,,
 6844b951-f5be-4e0e-ad8a-719a8729b122,hygrometer.ca,available,9.99,9.99,high,low,10,namesilo,,
 31fc7557-d1f2-43eb-8738-4a3d6f58822d,langer.ca,resell,,,high,low,6,,,
+9e3dada2-53ed-4742-bb32-ffeb825bbd27,trailerize.ca,available,9.32,9.32,high,low,10,spaceship,,
 24cc42d3-defc-4e2d-a94f-b83020d6567f,fayre.ca,available,11.98,14.98,high,low,5,namecheap,,
 6c8924f8-000c-4427-895f-132351a0c52d,localist.ca,resell,,,high,low,8,,,
 717ae106-5f42-4ff3-a9a3-9918db833183,peeking.ca,available,9.99,9.99,high,low,7,namesilo,,
@@ -293,11 +298,13 @@ f32e4bc4-5ae9-49eb-a1ab-545f9c04298f,deny.ca,resell,,,high,low,4,WHC Online Solu
 00d9fe80-92ec-4a04-aa33-048d2ea49641,funniest.ca,available,11.98,14.98,high,low,8,namecheap,,
 57ad0353-9e21-4dd2-b353-0478c16ce618,continues.ca,resell,,,high,low,9,CENTRALNIC CANADA INC,01/12/2009 07:00,01/12/2027 05:00
 b7ad9080-746b-4669-a341-0a7f305e94ff,corona.ca,available,,,high,low,6,,,
+b13aa07d-af25-4175-8bea-8a47b8beab7a,dotchin.ca,available,9.32,9.32,high,low,7,spaceship,,
 c56bcccb-e4e2-4b25-8ef7-e1f47cf1b565,unhand.ca,available,7.29,13.99,high,low,6,godaddy,,
 d747f221-8a36-4858-8011-9d87f63811ac,lyricality.ca,available,9.32,9.32,high,low,10,spaceship,,
 015d09a2-dbd6-4908-99a5-4b09309e626a,patisserie.ca,resell,,,high,low,10,Namespro Solutions Inc.,25/02/2009 20:32,25/02/2027 05:00
 76d7fdd5-8149-454e-a606-36673d25ed35,studies.ca,resell,,,high,low,7,Namespro Solutions Inc.,23/02/2003 17:01,23/02/2027 05:00
 6a2e5665-b981-4dbf-a10b-b529241ff3eb,worded.ca,available,11.98,14.98,high,low,6,namecheap,,
+9c567406-66c1-46bd-a219-674a9b417b5d,sacredise.ca,available,9.19,9.19,high,low,9,cloudflare,,
 44a3b01a-ee32-43d0-a10f-4c7f594624a8,boogie.ca,resell,,,high,low,6,,,
 335837f5-1f19-4857-bec9-bfcc2a1ce995,aldosterone.ca,available,9.99,9.99,high,low,11,namesilo,,
 417d3a5f-00bd-4a6f-ae97-13b951d942f6,singalong.ca,available,9.19,9.19,high,low,9,cloudflare,,
@@ -385,7 +392,6 @@ b410dbe2-302e-4f24-b273-3108bcbf6f13,serie.ca,resell,,,high,low,5,,,
 d58ba4ff-6f97-4406-80f4-b2b44b9f1f96,passe.ca,resell,,,high,low,5,BareMetal.com inc,25/02/2026 19:00,25/02/2027 19:00
 bb658d81-9a4b-4adf-b112-73d1795e2a0c,duplicity.ca,available,11.98,14.98,high,low,9,namecheap,,
 38612124-c72a-4ba1-bbcd-2505a04a9ed6,nwt.ca,resell,,,high,low,3,,,
-1db53078-f1ff-405b-a44f-8bafe59ca886,whiz.ca,resell,,,high,low,4,Grape Inc.,08/01/2003 17:01,08/01/2027 05:00
 7b80d389-f28f-4e3c-8c51-e65e28fda521,patterning.ca,available,9.32,9.32,high,low,10,spaceship,,
 a1255d26-5d6d-4e6c-bf06-235ea83878f9,celebritize.ca,available,9.19,9.19,high,low,11,cloudflare,,
 780492a5-887f-48fc-9dd1-31d4dfda78b9,seventeenth.ca,available,9.99,9.99,high,low,11,namesilo,,
@@ -566,6 +572,7 @@ df69d2dd-ce37-4ae5-b6d1-544be889fc48,socialization.ca,available,9.32,9.32,high,l
 63501b8b-425b-41d5-bb02-7f5cd5e55e62,motorcycle.ca,resell,,,high,low,10,WHC Online Solutions Inc.,18/02/2026 19:00,18/02/2027 19:00
 49861ffe-be15-434a-9c95-b723f0197b5b,plo.ca,resell,,,high,low,3,,,
 3b332d1b-26f0-4373-acbb-0516f600c1f7,wench.ca,available,9.32,9.32,high,low,5,spaceship,,
+98f4c434-1779-4dc5-a8a4-47010d96d0f5,floofer.ca,available,9.19,9.19,high,low,7,cloudflare,,
 246d0537-f868-4431-8627-179a9a3e3e93,excluding.ca,available,9.32,9.32,high,low,9,spaceship,,
 47aa53eb-7010-4c39-9a9a-92c1b699df34,forewarn.ca,available,9.32,9.32,high,low,8,spaceship,,
 53deffa3-043b-4f5f-b733-0e186a3941eb,teletype.ca,available,9.32,9.32,high,low,8,spaceship,,
@@ -646,7 +653,6 @@ da6554a2-0c8a-4d6e-a315-72a8d6ebb262,citing.ca,available,9.19,9.19,high,low,6,cl
 ea232b89-c569-4044-8bc4-79615a0b4904,orbs.ca,resell,,,high,low,4,,,
 b09d8590-c8d2-4cca-8895-679c938ef65e,beatmaker.ca,available,9.99,9.99,high,low,9,namesilo,,
 79d40a4e-c2d4-4a2a-91c9-b0aaca61a24e,shrubbery.ca,available,9.99,9.99,high,low,9,namesilo,,
-266bb686-db9f-4f69-af0f-f88094b88593,rig.ca,resell,,,high,low,3,MyID.ca INC.,08/01/2003 17:02,08/01/2027 05:00
 479cde87-1181-4ebd-95e5-2bf4fec490b8,compart.ca,available,9.99,9.99,high,low,7,namesilo,,
 e37425fd-25bd-4ac8-863b-f49211a1dd8b,coraller.ca,available,9.99,9.99,high,low,8,namesilo,,
 298b0fa5-1c9b-4981-b641-c4ef6407181c,ohmygosh.ca,available,,,high,low,8,,,
@@ -718,6 +724,7 @@ d8317a7a-1565-4d49-bd33-e11a278461aa,promgoer.ca,available,9.99,9.99,high,low,8,
 39dd39f3-d124-4a87-a4d7-f9a78e0be265,retardant.ca,available,9.99,9.99,high,low,9,namesilo,,
 91665bcd-4d81-4512-9684-eca563a3374e,cenote.ca,available,9.32,9.32,high,low,6,spaceship,,
 4cbd114c-31b3-4da8-b186-60d1016e38d7,vermicelli.ca,resell,,,high,low,10,,,
+82c2f7a8-cfa5-4d3c-910a-c732aeb6fd46,coachmate.ca,available,9.99,9.99,high,low,9,namesilo,,
 4ffaf9f2-0fe8-4657-9244-79c38559bec4,mistflower.ca,available,9.99,9.99,high,low,10,namesilo,,
 6f0fe7d5-0e70-4c1f-9284-922ff03d58cb,perinatal.ca,resell,,,high,low,9,BareMetal.com inc,06/04/2022 19:00,06/04/2027 19:00
 dc2598d8-d635-448e-aabe-b686a2894a1d,omnipresent.ca,available,11.98,14.98,high,low,11,namecheap,,
@@ -736,7 +743,6 @@ e2fb010d-50f4-4969-ac4b-791731b69320,preflight.ca,resell,,,high,medium,9,,,
 6f21cd8e-2d67-4978-8a51-660220f25060,pleasant.ca,resell,,,high,low,8,WHC Online Solutions Inc.,10/05/2007 14:14,10/05/2027 04:00
 c091806d-d60d-4253-9072-14bc99c01323,bae.ca,available,,,high,medium,3,,,
 4481d89f-5864-40c1-8c5c-67b0e49b3198,propping.ca,available,11.98,14.98,high,low,8,namecheap,,
-82c463ce-ab30-48b6-9291-85a3e7e335fd,brass.ca,resell,,,high,low,5,Grape Inc.,08/01/2003 17:02,08/01/2027 05:00
 085f3de2-aafd-449f-82f9-897424dc33f8,porcine.ca,available,8.56,9.25,medium,low,7,dynadot,,
 dc8c874b-b26f-4a6a-a499-04201e27b334,bedfellow.ca,available,9.99,9.99,high,low,9,namesilo,,
 83a287c0-c51e-40ad-8ec3-5aa81c3fb74e,unep.ca,available,11.98,14.98,high,medium,4,namecheap,,
@@ -789,7 +795,6 @@ c9a1b38d-c3ad-4a05-82ac-32230f7c5acd,dune.ca,resell,,,high,low,4,,,
 8db4a2e2-7e10-4ada-9a26-7fcfdbf2c2f9,capricious.ca,resell,,,high,low,10,"Go Daddy Domains Canada, Inc",15/07/2015 17:45,15/07/2027 17:45
 c0137b90-c7eb-4cdd-a900-1e09748c2c4c,barefaced.ca,available,9.99,9.99,high,low,9,namesilo,,
 10835931-bde9-4c0d-ac74-02a02044b6cd,immiscible.ca,available,9.99,9.99,medium,low,10,namesilo,,
-bf4ee36d-b600-47b9-a4b3-21b33cb181e5,temp.ca,resell,,,high,low,4,BareMetal.com inc,08/01/2003 17:01,08/01/2027 05:00
 7aaba7b1-f0e6-40f1-8c79-3803c8fb0d1a,forwards.ca,resell,,,high,low,8,,,
 de4dfc03-b085-4df0-8247-35e86ac9e2d3,swimmingly.ca,available,9.99,9.99,high,low,10,namesilo,,
 f611f28c-f2b1-418b-981e-e527183ad985,moneyer.ca,available,9.19,9.19,high,low,7,cloudflare,,
@@ -821,7 +826,6 @@ a1709ccb-292b-407d-85a5-c7708d163b93,tir.ca,resell,,,high,low,3,,,
 0a30822c-053c-4136-8868-93cfc629af95,changeover.ca,resell,,,high,low,11,Namespro Solutions Inc.,02/09/2009 19:45,02/09/2027 04:00
 54a3de2b-e81c-4acf-9746-2a9967334339,careerism.ca,available,9.99,9.99,high,low,9,namesilo,,
 9c50d560-7bf2-48a1-8a46-95d4e3059434,wikiverse.ca,available,9.32,9.32,high,low,9,spaceship,,
-cd51a862-85b4-4024-b48d-d127a7f37e19,shares.ca,resell,,,high,low,6,MyID.ca INC.,08/01/2003 17:00,08/01/2027 05:00
 b94284ae-e596-4c0b-99df-5fc2034b8e45,hardcourt.ca,available,9.99,9.99,high,low,10,namesilo,,
 efac52b6-a32a-4144-83ae-2e7386c4ebea,wrecked.ca,resell,,,high,low,7,CENTRALNIC CANADA INC,22/09/2010 19:37,22/09/2028 04:00
 720fb94a-038f-447c-9c40-4a37becbdb62,misguided.ca,available,9.19,9.19,high,low,9,cloudflare,,
@@ -846,6 +850,7 @@ eb450fb8-ffc4-490c-8261-cbecc9166d8f,titbit.ca,available,9.19,9.19,high,low,6,cl
 d56bc3e3-b0bb-4038-b5d6-e6417aac9353,menagerie.ca,resell,,,high,low,9,,,
 efe8588e-6fa1-47c2-a8ed-bcc6c3ed8f92,bedtable.ca,available,8.81,9.18,high,low,8,porkbun,,
 85e0fbd4-667d-4282-91bb-8144a2c5f1a5,rainmaking.ca,available,7.29,13.99,high,low,10,godaddy,,
+9d7fbd9f-e93b-409b-ad4c-092ca268943f,mashal.ca,available,9.99,9.99,high,low,6,namesilo,,
 1887fe09-f479-489a-84ec-ca721705d47d,crass.ca,available,11.98,14.98,high,low,5,namecheap,,
 ba6d2e36-6578-4893-8e6a-8591cab67332,bandpass.ca,available,11.98,14.98,high,low,8,namecheap,,
 b08c9df9-f380-4c09-a487-583798d8f7f7,incorrupt.ca,available,9.32,9.32,high,low,9,spaceship,,
@@ -860,6 +865,7 @@ c55689d4-0230-4d9e-aea2-68a2cbb2dca9,lungs.ca,resell,,,high,low,5,,,
 0c5687ce-ac43-4570-a9f4-ea338b0f5de6,suvs.ca,resell,,,high,low,4,,,
 6b14d80d-a6e1-45ac-9e14-2ea4a31606f1,foh.ca,resell,,,high,medium,3,,,
 d593c20a-6ff2-4b48-85cf-48103cd99896,ultrasafe.ca,available,9.99,9.99,high,low,9,namesilo,,
+e9cc9659-c7ba-4592-b4c6-bb4cef3dc5ba,meatza.ca,available,9.32,9.32,high,low,6,spaceship,,
 f6498f44-fd04-4166-b582-b90ed0d839bd,pontifical.ca,available,9.32,9.32,high,low,10,spaceship,,
 1342c3d3-461a-41e5-babe-444252273e57,rasse.ca,available,9.32,9.32,high,low,5,spaceship,,
 488a9f55-9da2-4ca5-b028-2433ad3d217f,distally.ca,available,9.32,9.32,medium,low,8,spaceship,,
@@ -877,6 +883,7 @@ f34e6bbb-acd0-46cc-9770-f8b39159cf9d,happier.ca,resell,,,high,low,7,MyID.ca INC.
 5c6b8a74-b9bc-4502-bbbf-2eebaf3fd6a2,outdoors.ca,resell,,,high,low,8,"Go Daddy Domains Canada, Inc",15/11/2000 23:41,26/02/2027 05:00
 2b6583fe-37c0-40d7-861e-e0508844dc36,unfasten.ca,available,9.32,9.32,high,low,8,spaceship,,
 c847e820-8c67-4c2b-98dd-4d55c4f66a31,cedarn.ca,available,9.99,9.99,high,low,6,namesilo,,
+bbddb4fa-836f-47be-ada3-dc0d3da20445,thanksies.ca,available,11.98,14.98,high,low,9,namecheap,,
 9ac4c5db-b177-46c1-b390-662df66e4741,glycosome.ca,available,9.32,9.32,high,low,9,spaceship,,
 3bb6b880-d2ed-4aea-8c27-3be3bd5b7bd6,vre.ca,resell,,,high,low,3,,,
 703d79af-ee8b-4ab3-b489-7164b46bdcf6,medially.ca,available,9.99,9.99,high,low,8,namesilo,,
@@ -992,10 +999,3 @@ c164d8ee-39a1-42c5-9188-abb39c7a449a,micr.ca,available,9.99,9.99,high,low,4,name
 1a4105c7-3a64-47c2-9e4b-5ee8edf9d670,viscerotonic.ca,available,9.32,9.32,high,low,12,spaceship,,
 d48677f7-9b8b-4233-9bbd-85783c4ed6bf,viceroyalty.ca,available,9.99,9.99,high,low,11,namesilo,,
 57f91bb0-2152-44bd-96cc-438801e2d08d,illuminer.ca,available,9.32,9.32,high,low,9,spaceship,,
-b786c80a-6830-4282-bc59-4ebec064bca8,chronometer.ca,available,9.32,9.32,high,low,11,spaceship,,
-73c42d9b-0b02-41b2-9ae9-74fc926c37a2,saddlebag.ca,available,9.99,9.99,high,low,9,namesilo,,
-69b89edd-a3b8-43ec-9e4a-a40add031be1,youngster.ca,resell,,,high,low,9,"Go Daddy Domains Canada, Inc",14/08/2006 21:45,14/08/2027 04:00
-33d3a78d-8368-46aa-882d-6b67bfe40273,defeasible.ca,available,9.19,9.19,medium,low,10,cloudflare,,
-64da2014-d449-428b-b570-3bd65261b602,bottlenose.ca,available,9.99,9.99,high,low,10,namesilo,,
-a7ffb3ea-097f-4b5a-acee-f1feb03ab1e4,herbaceous.ca,available,11.98,14.98,high,low,10,namecheap,,
-c3261695-ab35-43b4-a9a2-e41e7c584c0f,sated.ca,available,9.19,9.19,high,low,5,cloudflare,,
