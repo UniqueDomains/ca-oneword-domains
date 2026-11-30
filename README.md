@@ -4,9 +4,9 @@
 
 1,000 real .ca one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [43,239 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [43,349 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-31,261 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
+31,382 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
 
 Live page: [unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=top_tld_page)
 
@@ -38,6 +38,7 @@ The first 20 rows of the file, in the file's order.
 | splay.ca        | available | $9.99          | $9.99         | high           | low    | 5      |
 | alternates.ca   | available | $9.16          | $9.16         | medium         | low    | 10     |
 | snowbound.ca    | resell    | —              | —             | high           | low    | 9      |
+| trucks.ca       | resell    | —              | —             | high           | low    | 6      |
 | shipyard.ca     | resell    | —              | —             | high           | low    | 8      |
 | beautified.ca   | available | $9.99          | $9.99         | high           | low    | 10     |
 | abroad.ca       | resell    | —              | —             | high           | low    | 6      |
@@ -51,7 +52,6 @@ The first 20 rows of the file, in the file's order.
 | ncap.ca         | resell    | —              | —             | high           | low    | 4      |
 | seder.ca        | available | $8.66          | $9.16         | high           | low    | 5      |
 | essentialist.ca | available | $9.32          | $9.32         | high           | low    | 12     |
-| fluoridate.ca   | available | $9.32          | $9.32         | high           | low    | 10     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 13,781 names in the live list today.
+- The files hold 1,000 rows of the 14,777 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
