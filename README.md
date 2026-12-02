@@ -4,9 +4,9 @@
 
 1,000 real .ca one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [44,852 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [47,602 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-32,171 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
+34,225 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
 
 Live page: [unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=top_tld_page)
 
@@ -42,7 +42,9 @@ The first 20 rows of the file, in the file's order.
 | shipyard.ca    | resell    | —              | —             | high           | low    | 8      |
 | beautified.ca  | available | $9.99          | $9.99         | high           | low    | 10     |
 | abroad.ca      | resell    | —              | —             | high           | low    | 6      |
+| phalanger.ca   | available | $9.99          | $9.99         | high           | low    | 9      |
 | metafile.ca    | available | $9.99          | $9.99         | high           | low    | 8      |
+| explicative.ca | available | $9.99          | $9.99         | high           | low    | 11     |
 | austerity.ca   | available | $9.99          | $9.99         | high           | low    | 9      |
 | instaban.ca    | available | $9.99          | $9.99         | high           | low    | 8      |
 | fingerling.ca  | available | $11.98         | $14.98        | high           | low    | 10     |
@@ -50,8 +52,6 @@ The first 20 rows of the file, in the file's order.
 | comfortably.ca | available | $9.32          | $9.32         | high           | low    | 11     |
 | badam.ca       | available | $9.99          | $9.99         | high           | low    | 5      |
 | mollify.ca     | available | $11.98         | $14.98        | high           | low    | 7      |
-| ncap.ca        | resell    | —              | —             | high           | low    | 4      |
-| seder.ca       | available | $8.66          | $9.16         | high           | low    | 5      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 16,896 names in the live list today.
+- The files hold 1,000 rows of the 19,673 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
