@@ -4,9 +4,9 @@
 
 1,000 real .ca one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [50,898 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [54,057 names on .ca](https://unique.domains/tld/ca); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-36,925 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
+39,544 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
 
 Live page: [unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=top_tld_page)
 
@@ -36,6 +36,7 @@ The first 20 rows of the file, in the file's order.
 | husbandman.ca   | available | $9.32          | $9.32         | high           | low    | 10     |
 | ankus.ca        | available | $9.32          | $9.32         | high           | low    | 5      |
 | splay.ca        | available | $9.99          | $9.99         | high           | low    | 5      |
+| beka.ca         | resell    | —              | —             | high           | medium | 4      |
 | alternates.ca   | available | $9.16          | $9.16         | medium         | low    | 10     |
 | snowbound.ca    | resell    | —              | —             | high           | low    | 9      |
 | trucks.ca       | resell    | —              | —             | high           | low    | 6      |
@@ -51,7 +52,6 @@ The first 20 rows of the file, in the file's order.
 | fingerling.ca   | available | $11.98         | $14.98        | high           | low    | 10     |
 | keas.ca         | available | $9.32          | $9.32         | high           | low    | 4      |
 | comfortably.ca  | available | $9.32          | $9.32         | high           | low    | 11     |
-| badam.ca        | available | $9.99          | $9.99         | high           | low    | 5      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 22,229 names in the live list today.
+- The files hold 1,000 rows of the 23,638 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
