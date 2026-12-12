@@ -1,14 +1,14 @@
-# 59,604 Available One-Word .ca Domains
+# 62,536 Available One-Word .ca Domains
 
-59,604 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
+62,536 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 100 .ca sales in the last 12 months, median $505.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 59,604 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
+**[See all 62,536 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (9,041 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (61,014 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
 
 **How many one-word .ca domains are still available?**
 
-59,604 of the 75,881 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+62,536 of the 78,973 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .ca domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | demand | length |
-| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abdal.ca         | available | $9.99          | $9.99         | low    | 5      |
-| abigail.ca       | resell    | —              | —             | low    | 7      |
-| abiogenetical.ca | available | $9.32          | $9.32         | low    | 13     |
-| abroad.ca        | resell    | —              | —             | low    | 6      |
-| abutting.ca      | available | $9.99          | $9.99         | low    | 8      |
-| accidence.ca     | available | $9.32          | $9.32         | low    | 9      |
-| accompanist.ca   | available | $9.99          | $9.99         | low    | 11     |
-| acescent.ca      | available | $9.32          | $9.32         | low    | 8      |
-| actinaria.ca     | available | $9.19          | $9.19         | low    | 9      |
-| actinide.ca      | available | $9.32          | $9.32         | low    | 8      |
-| addable.ca       | available | $9.19          | $9.19         | low    | 7      |
-| additivity.ca    | available | $8.78          | $9.18         | low    | 10     |
-| adhesiveness.ca  | available | $9.32          | $9.32         | low    | 12     |
-| admass.ca        | available | $9.32          | $9.32         | low    | 6      |
-| admeasure.ca     | available | $9.32          | $9.32         | low    | 9      |
-| admired.ca       | resell    | —              | —             | low    | 7      |
-| aduise.ca        | available | $9.32          | $9.32         | low    | 6      |
-| adventitia.ca    | available | $9.99          | $9.99         | low    | 10     |
-| aegiceras.ca     | available | $9.99          | $9.99         | low    | 9      |
-| affected.ca      | available | $9.32          | $9.32         | low    | 8      |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abdal.ca        | available | $9.99          | $9.99         | low    | 5      |
+| abigail.ca      | resell    | —              | —             | low    | 7      |
+| abroad.ca       | resell    | —              | —             | low    | 6      |
+| abutting.ca     | available | $9.99          | $9.99         | low    | 8      |
+| academicals.ca  | available | $9.99          | $9.99         | low    | 11     |
+| accidence.ca    | available | $9.32          | $9.32         | low    | 9      |
+| accompanist.ca  | available | $9.99          | $9.99         | low    | 11     |
+| actinaria.ca    | available | $9.19          | $9.19         | low    | 9      |
+| actinide.ca     | available | $9.32          | $9.32         | low    | 8      |
+| addable.ca      | available | $9.19          | $9.19         | low    | 7      |
+| additivity.ca   | available | $8.78          | $9.18         | low    | 10     |
+| adhesiveness.ca | available | $9.32          | $9.32         | low    | 12     |
+| admass.ca       | available | $9.32          | $9.32         | low    | 6      |
+| admeasure.ca    | available | $9.32          | $9.32         | low    | 9      |
+| admired.ca      | resell    | —              | —             | low    | 7      |
+| aduise.ca       | available | $9.32          | $9.32         | low    | 6      |
+| adventitia.ca   | available | $9.99          | $9.99         | low    | 10     |
+| aegiceras.ca    | available | $9.99          | $9.99         | low    | 9      |
+| affected.ca     | available | $9.32          | $9.32         | low    | 8      |
+| affined.ca      | available | $9.32          | $9.32         | low    | 7      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 46,856 names in the live list today.
+- The files hold 1,000 rows of the 49,269 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
