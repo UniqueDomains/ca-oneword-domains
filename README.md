@@ -1,14 +1,14 @@
-# 70,507 Available One-Word .ca Domains
+# 73,391 Available One-Word .ca Domains
 
-70,507 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 99 .ca sales in the last 12 months, median $505.
+73,391 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 99 .ca sales in the last 12 months, median $505.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 70,507 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (10,858 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (67,897 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
+**[See all 73,391 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (11,975 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (70,407 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
 
 **How many one-word .ca domains are still available?**
 
-70,507 of the 87,469 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+73,391 of the 90,474 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .ca domain cost?**
 
@@ -42,7 +42,7 @@ The first 20 names of the file in alphabetical order.
 | ---------------- | --------- | -------------- | ------------- | ------ | ------ |
 | aaaoc.ca         | available | $9.32          | $9.32         | low    | 5      |
 | abdal.ca         | available | $9.99          | $9.99         | low    | 5      |
-| abroad.ca        | resell    | —              | —             | low    | 6      |
+| abroad.ca        | resell    | —              | —             | medium | 6      |
 | abutting.ca      | available | $9.99          | $9.99         | low    | 8      |
 | academicals.ca   | available | $9.99          | $9.99         | low    | 11     |
 | accidence.ca     | available | $9.32          | $9.32         | low    | 9      |
