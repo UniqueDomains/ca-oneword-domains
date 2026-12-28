@@ -1,14 +1,14 @@
-# 109,230 Available One-Word .ca Domains
+# 112,996 Available One-Word .ca Domains
 
-109,230 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 96 .ca sales in the last 12 months, median $505.
+112,996 one-word .ca names are free to register today. Cheapest first year $7.29 at GoDaddy, renewal $13.99 there. 95 .ca sales in the last 12 months, median $505.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 109,230 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
+**[See all 112,996 names at unique.domains/tld/ca](https://unique.domains/tld/ca?utm_source=github&utm_medium=referral&utm_campaign=repo_ca_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/ca-oneword-domains/raw/main/ca.json) • [.com list (24,638 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/ca-oneword-domains/stargazers)
 
 **How many one-word .ca domains are still available?**
 
-109,230 of the 128,262 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+112,996 of the 132,224 .ca names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .ca domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $7.29, and renews at $13.99.
 
 **What do .ca domains sell for?**
 
-96 .ca sales in the last 12 months, median $505.
+95 .ca sales in the last 12 months, median $505.
 
 ## Download
 
@@ -43,7 +43,6 @@ The first 20 names of the file in alphabetical order.
 | aaaoc.ca         | available | $9.32          | $9.32         | low    | 5      |
 | abroad.ca        | resell    | —              | —             | medium | 6      |
 | abutting.ca      | available | $9.99          | $9.99         | low    | 8      |
-| academicals.ca   | available | $9.99          | $9.99         | low    | 11     |
 | accidence.ca     | available | $9.32          | $9.32         | low    | 9      |
 | accountholder.ca | available | $11.98         | $14.98        | low    | 13     |
 | actinaria.ca     | available | $9.19          | $9.19         | low    | 9      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | afrophile.ca     | available | $11.98         | $14.98        | low    | 9      |
 | agamid.ca        | available | $9.32          | $9.32         | low    | 6      |
 | agarita.ca       | available | $9.32          | $9.32         | low    | 7      |
+| agrimotor.ca     | available | $9.99          | $9.99         | low    | 9      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 72,404 names in the live list.
+- The files hold 1,000 rows of the 94,091 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
